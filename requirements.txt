@@ -1,0 +1,36 @@
+# Bill Extraction API Dependencies
+
+# Web Framework
+fastapi
+uvicorn[standard]
+python-multipart
+
+# HTTP Client
+httpx
+
+# OpenAI API
+openai
+
+# Anthropic (Claude) - Optional alternative
+anthropic
+
+# Image Processing
+Pillow
+PyMuPDF
+
+# Data Validation
+pydantic
+
+# Environment Variables
+python-dotenv
+
+# Logging and Monitoring
+loguru
+
+# Optional: OCR fallback
+# pytesseract==0.3.10
+
+# Optional: Advanced image processing
+# opencv-python==4.9.0.80
+# numpy==1.26.4
+

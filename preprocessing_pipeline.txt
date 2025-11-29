@@ -1,0 +1,28 @@
+Raw Image Bytes
+       ↓
+┌──────────────────────┐
+│ 1. Load & RGB Convert│  ← Handle transparency
+└──────────────────────┘
+       ↓
+┌──────────────────────┐
+│ 2. Median Filter     │  ← Remove noise
+└──────────────────────┘
+       ↓
+┌──────────────────────┐
+│ 3. Auto-Contrast     │  ← Stretch histogram
+│ 4. Contrast Boost    │  ← +30% contrast
+└──────────────────────┘
+       ↓
+┌──────────────────────┐
+│ 5. Sharpen (1.5x)    │  ← Crisp edges
+└──────────────────────┘
+       ↓
+┌──────────────────────┐
+│ 6. EXIF Transpose    │  ← Fix rotation
+└──────────────────────┘
+       ↓
+┌──────────────────────┐
+│ 7. Upscale to 1000px │  ← Ensure resolution
+└──────────────────────┘
+       ↓
+ Enhanced PNG Bytes → Sent to GPT-4 Vision
