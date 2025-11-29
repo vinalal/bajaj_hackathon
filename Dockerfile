@@ -6,9 +6,9 @@ WORKDIR /app
 
 # Install system dependencies
 RUN apt-get update && apt-get install -y \
-    libgl1-mesa-glx \
+    libgl1 \
     libglib2.0-0 \
-    && rm -rf /var/lib/apt/lists/*
+    && rm -rf /var/lib/apt
 
 # Copy requirements first for better caching
 COPY requirements.txt .
@@ -17,7 +17,8 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 # Copy application code
-COPY main.py models.py extractor.py ./
+# Copy application code
+COPY main.py models.py extractor.py preprocessor.py ./ 
 
 # Expose port
 EXPOSE 8000
